@@ -1,0 +1,66 @@
+{
+  "personalInfo": {
+    "name": "Ken Chan Cabebe",
+    "role": "BSIT Student | Aspiring Junior Web/Software Developer",
+    "tagline": "Second-year IT student learning to build clean, working web and software projects.",
+    "cta": { "label": "View My Projects", "href": "#projects" },
+    "profileImage": { "src": "images/profile.jpg", "alt": "Profile picture of Ken Chan Cabebe" },
+    "email": "kenchancabebe@gmail.com",
+    "about": [
+      "I am a second-year Bachelor of Science in Information Technology student at Caraga State University. I was a Dean's Lister in my first year, second semester.",
+      "Alongside my studies I have worked part-time as a copywriter since 2025, which taught me to communicate clearly and meet deadlines. I am now building my skills in web development, programming and databases through coursework and projects."
+    ],
+    "interests": ["Web development", "Machine learning", "Badminton"],
+    "goals": "I am aiming for a Junior Web/Software Developer internship and expect to graduate in 2028."
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com/kenchancabebe-cell" },
+    { "name": "Portfolio Repository", "url": "https://github.com/kenchancabebe-cell/cabebe-kenchan-portfolio" }
+  ],
+  "skills": [
+    { "category": "Web Development", "items": ["HTML", "CSS", "JavaScript", "JSON"] },
+    { "category": "Back-End and Databases", "items": ["PHP", "PDO", "MySQL/MariaDB", "REST APIs"] },
+    { "category": "Programming and Computer Science", "items": ["C", "Object-Oriented Programming", "Data Structures and Algorithms"] },
+    { "category": "Tools and Other", "items": ["Git and GitHub", "Copywriting", "Image editing"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "Expected graduation: 2028",
+      "description": "Currently in my second year. Coursework includes Intermediate Programming, Information Management, Networking, Data Structures and Algorithms, and Web Systems and Technologies."
+    },
+    {
+      "institution": "Sololearn",
+      "program": "Introduction to HTML and Introduction to CSS (certificates)",
+      "dates": "December 2025",
+      "description": "Completed two beginner courses on the structure and styling of web pages."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Library Management System",
+      "description": "A group final project for Object-Oriented Programming (CSC 104), built with a classmate. It applies OOP concepts to manage a library's records.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Illustration card titled Library Management System",
+      "technologies": ["Object-Oriented Programming", "Group project"],
+      "link": "https://github.com/kenchancabebe-cell"
+    },
+    {
+      "title": "Student Records CRUD API",
+      "description": "A REST-style API for IT 110 that creates, reads, updates and deletes student records in a database, with input validation, prepared statements and 14 passing automated tests.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Illustration card titled Student Records CRUD API",
+      "technologies": ["PHP", "PDO", "MySQL/MariaDB", "JSON"],
+      "link": "https://github.com/kenchancabebe-cell"
+    },
+    {
+      "title": "Divide and Conquer Algorithms Video",
+      "description": "A group video project for Data Structures and Algorithms (ITE 14) explaining divide-and-conquer. My part covered recurrences, quick sort and a short example program in C.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Illustration card titled Divide and Conquer Algorithms",
+      "technologies": ["C", "Algorithms", "Group project"],
+      "link": "https://github.com/kenchancabebe-cell"
+    }
+  ]
+}
