@@ -61,7 +61,7 @@
       "imageAlt": "Illustration card titled Divide and Conquer Algorithms",
       "technologies": ["C", "Algorithms", "Group project"],
       "link": "https://github.com/kenchancabebe-cell"
-    }
+    },
     {
   "title": "Test Project",
   "description": "A new project added only in the JSON file to test dynamic rendering.",
