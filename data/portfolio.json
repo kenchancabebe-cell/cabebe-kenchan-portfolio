@@ -64,3 +64,12 @@
     }
   ]
 }
+{
+  "title": "Test Project",
+  "description": "A new project added only in the JSON file to test dynamic rendering.",
+  "image": "images/project1.jpg",
+  "imageAlt": "Test project image",
+  "technologies": ["JavaScript"],
+  "link": "https://github.com/kenchancabebe-cell"
+}
+
